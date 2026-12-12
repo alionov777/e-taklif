@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maxsus taklif ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div id="decorations"></div>
+
+  <main class="app">
+
+    <section class="screen active" id="questionScreen">
+      <div class="eyebrow">✦ SIZ UCHUN MAXSUS TAKLIF</div>
+      <div class="main-heart">♡</div>
+      <h1>Birgalikda<br><em>vaqt o‘tkazamizmi?</em></h1>
+      <p class="subtitle">Siz bilan unutilmas bir kunni o‘tkazishni istardim</p>
+      <div class="button-group">
+        <button class="primary-button" id="yesButton">Ha, albatta ♡</button>
+        <button class="secondary-button" id="noButton">Yo‘q</button>
+      </div>
+      <p class="tiny-note">Kichik bir taklif, chiroyli bir xotira...</p>
+    </section>
+
+    <section class="screen" id="locationScreen">
+      <div class="eyebrow">01 / JOY TANLASH</div>
+      <h2>Qayerga boramiz?</h2>
+      <p class="subtitle">O‘zingizga yoqqan joyni tanlang</p>
+      <div class="location-grid" id="locationGrid"></div>
+      <button class="text-button" id="backToQuestion">← Orqaga</button>
+    </section>
+
+    <section class="screen" id="galleryScreen">
+      <div class="eyebrow">02 / TANLANGAN JOY</div>
+      <h2 id="galleryTitle">Joy nomi</h2>
+      <p class="subtitle">Bu joy sizga yoqadimi?</p>
+      <div class="gallery-grid" id="galleryGrid"></div>
+      <div class="button-group">
+        <button class="primary-button" id="likePlaceButton">Yoqdi ♡</button>
+        <button class="secondary-button" id="changePlaceButton">Boshqa joy tanlash</button>
+      </div>
+    </section>
+
+    <section class="screen" id="calendarScreen">
+      <div class="eyebrow">03 / SANANI TANLASH</div>
+      <h2>Qaysi kuni?</h2>
+      <p class="subtitle">O‘zingizga qulay kunni belgilang</p>
+
+      <div class="calendar">
+        <div class="calendar-header">
+          <button id="prevMonth" aria-label="Oldingi oy">‹</button>
+          <h3 id="monthLabel"></h3>
+          <button id="nextMonth" aria-label="Keyingi oy">›</button>
+        </div>
+        <div class="weekdays">
+          <span>Du</span><span>Se</span><span>Cho</span>
+          <span>Pa</span><span>Ju</span><span>Sha</span><span>Ya</span>
+        </div>
+        <div class="calendar-days" id="calendarDays"></div>
+      </div>
+
+      <p class="selected-date" id="selectedDate">Sana tanlanmagan</p>
+      <button class="primary-button full-button" id="dateContinue" disabled>Davom etish</button>
+      <button class="text-button" id="backToGallery">← Orqaga</button>
+    </section>
+
+    <section class="screen" id="timeScreen">
+      <div class="eyebrow">04 / VAQTNI TANLASH</div>
+      <h2>Soat nechada?</h2>
+      <p class="subtitle" id="timeDateLabel"></p>
+
+      <div class="time-options">
+        <button class="time-chip" data-time="12:00">12:00</button>
+        <button class="time-chip" data-time="14:00">14:00</button>
+        <button class="time-chip" data-time="16:00">16:00</button>
+        <button class="time-chip" data-time="18:00">18:00</button>
+        <button class="time-chip" data-time="19:00">19:00</button>
+      </div>
+
+      <label class="custom-time-label" for="customTime">Yoki boshqa vaqtni kiriting</label>
+      <input type="time" id="customTime">
+
+      <button class="primary-button full-button" id="confirmButton" disabled>Yakunlash ♡</button>
+      <button class="text-button" id="cancelButton">← Orqaga</button>
+    </section>
+
+    <section class="screen" id="finalScreen">
+      <div class="eyebrow">✦ HAMMASI TAYYOR</div>
+      <div class="success-heart">♡</div>
+      <h1>Bu kun <em>o‘zgacha bo‘ladi</em></h1>
+      <p class="subtitle">Bizning kichik uchrashuv rejamiz</p>
+
+      <div class="confirmation-card" id="confirmationDetails"></div>
+
+      <button class="primary-button full-button" id="restartButton">Tasdiqlash ♡</button>
+      <p class="tiny-note" id="finalNote">Chiroyli xotiralar sari...</p>
+    </section>
+
+  </main>
+
+  <div class="charos-banner" id="charosBanner">♡ Charos uchun ♡</div>
+
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxDismiss">×</button>
+    <img id="lightboxImage" src="" alt="Tanlangan joy rasmi">
+  </div>
+
+  <script src="/script.js"></script>
+</body>
+</html>
